@@ -1,3 +1,3 @@
 # Formas de presentación:
 ## PDF
-Cusando tengamos que realizar una investigación, esta deberá ser realizada en cualquier programa para 
+Cuando tengamos que realizar una investigación, esta deberá ser realizada en Word o en otro programa para luego ser transformado a PDF y subirlo al eva.
