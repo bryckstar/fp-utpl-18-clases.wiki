@@ -38,7 +38,14 @@ Las ventajas de este paradigma: Se puede reutilizar el mismo código en diferent
 * PALs
 
 
-**Programación Orientada a Objetos**: EL programa desarrollado se define a como describiríamos las cosas en la vida real a través de objetos, los cuales pueden relacionarse entre si y con otros tipos de diferentes plataformas, los objetos que tengan características en común se agrupan en clases.
+**Programación Orientada a Objetos**: EL programa desarrollado se define a como describiríamos las cosas en la vida real a través de objetos, los cuales pueden relacionarse entre si y con otros tipos de diferentes plataformas, los objetos que tengan características en común se agrupan en clases. Los principales lenguajes son:
+* C++ 
+* C#
+* Delphi
+* Java
+* PHP
+* Python
+* Smalltalk
 
 
 ## Bibliografía:
